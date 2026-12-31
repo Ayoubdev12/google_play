@@ -14,7 +14,7 @@
     "platforms": [
       {
         "id": "newpipe",
-        "visible": true,
+        "visible": false,
         "order": 1
       },
       {
@@ -35,11 +35,13 @@
     ]
   },
   "telegram": {
-    "popup_enabled": true,
+    "popup_enabled": false,
+     "popup_min_interval_seconds": 86400,
     "channel_url": "https://t.me/your_channel"
+    
   },
   "ads": {
-    "enabled": true,
+    "enabled": false,
     "banner_enabled": true,
     "banner_unit_id": "ca-app-pub-3940256099942544/6300978111",
     "interstitial_enabled": true,
