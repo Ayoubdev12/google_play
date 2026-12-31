@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "features": {
+    "show_download_button": true,
+    "show_background_play_button": true,
+    "show_share_button": true
+  },
+  "selector": {
+    "search_enabled": true,
+    "platforms": [
+      {
+        "id": "newpipe",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "tiktok",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "facebook",
+        "visible": true,
+        "order": 3
+      }
+    ]
+  },
+  "telegram": {
+    "popup_enabled": true,
+    "channel_url": "https://t.me/your_channel"
+  }
+}
