@@ -5,30 +5,18 @@
     "show_background_play_button": true,
     "show_share_button": true
   },
-  "ads": {
-  "enabled": true,
-  "banner_enabled": true,
-  "banner_unit_id": "	ca-app-pub-3940256099942544/6300978111",
-  "interstitial_enabled": true,
-  "interstitial_unit_id": "ca-app-pub-3940256099942544/1033173712",
-  "interstitial_min_interval_seconds": 180,
-  "app_open_enabled": true,
-  "app_open_unit_id": "ca-app-pub-3940256099942544/9257395921",
-  "app_open_min_interval_seconds": 900
-},
   "selector": {
     "search_enabled": true,
+    "title": "ProTube",
+    "subtitle": "Search, watch and explore",
+    "quick_access_title": "Quick access",
+    "recent_enabled": true,
     "platforms": [
       {
         "id": "newpipe",
         "visible": true,
         "order": 1
       },
-      {
-        "id": "youtube",
-        "visible": true,
-        "order": 4
-     },
       {
         "id": "tiktok",
         "visible": true,
@@ -38,12 +26,27 @@
         "id": "facebook",
         "visible": true,
         "order": 3
+      },
+      {
+        "id": "youtube",
+        "visible": true,
+        "order": 4
       }
-      
     ]
   },
   "telegram": {
     "popup_enabled": true,
     "channel_url": "https://t.me/your_channel"
+  },
+  "ads": {
+    "enabled": true,
+    "banner_enabled": true,
+    "banner_unit_id": "ca-app-pub-3940256099942544/6300978111",
+    "interstitial_enabled": true,
+    "interstitial_unit_id": "ca-app-pub-3940256099942544/1033173712",
+    "interstitial_min_interval_seconds": 180,
+    "app_open_enabled": true,
+    "app_open_unit_id": "ca-app-pub-3940256099942544/9257395921",
+    "app_open_min_interval_seconds": 900
   }
 }
