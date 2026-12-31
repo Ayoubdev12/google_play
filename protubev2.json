@@ -36,17 +36,25 @@
   },
   "telegram": {
     "popup_enabled": true,
-    "channel_url": "https://t.me/+aqAWFSdKmgo5ODdk"
+    "channel_url": "https://t.me/your_channel"
   },
   "ads": {
-    "enabled": true,
-    "banner_enabled": true,
+    "enabled": false,
+    "banner_enabled": false,
     "banner_unit_id": "ca-app-pub-3940256099942544/6300978111",
-    "interstitial_enabled": true,
+    "interstitial_enabled": false,
     "interstitial_unit_id": "ca-app-pub-3940256099942544/1033173712",
     "interstitial_min_interval_seconds": 180,
-    "app_open_enabled": true,
+    "app_open_enabled": false,
     "app_open_unit_id": "ca-app-pub-3940256099942544/9257395921",
     "app_open_min_interval_seconds": 900
+  },
+  "force_update": {
+    "enabled": false,
+    "title": "Update required",
+    "message": "Please install the latest version to continue.",
+    "button_text": "Update now",
+    "icon": "app",
+    "url": "https://your-update-link.com"
   }
 }
