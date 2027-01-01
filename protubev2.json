@@ -14,7 +14,7 @@
     "platforms": [
       {
         "id": "newpipe",
-        "visible": false,
+        "visible": true,
         "order": 1
       },
       {
