@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "features": {
-    "show_download_button": false,
+    "show_download_button": true,
     "show_background_play_button": true,
     "show_share_button": true
   },
